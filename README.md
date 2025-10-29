@@ -3,7 +3,7 @@
 <h3 align="center">💻 MERN Stack Developer | 🚀 Full Stack Engineer | 🌱 Lifelong Learner</h3>
 
 <p align="center">
-  <a href="https://hamzashazy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=flat-square&logo=vercel" /></a>
+  <a href="https://hamzashazy.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=flat-square&logo=netlify" /></a>
   <a href="https://linkedin.com/in/hamzashazy"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" /></a>
   <a href="mailto:hamzashazy.work@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail" /></a>
   <a href="https://github.com/hamzashazy"><img src="https://img.shields.io/badge/GitHub-Follow-black?style=flat-square&logo=github" /></a>
