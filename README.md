@@ -1,9 +1,9 @@
-<h1 align="center">🌐 Hamza Shahzad</h1>
+<h1 align="center">👋 Hi, I'm Hamza Shahzad</h1>
 
-<h3 align="center">💻 MERN Stack Developer | 🧠 Lifelong Learner | 🚀 Tech Enthusiast</h3>
+<h3 align="center">💻 MERN Stack Developer | 🚀 Full Stack Engineer | 🌱 Lifelong Learner</h3>
 
 <p align="center">
-  <a href="https://hamzashazy.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=flat-square&logo=netlify" /></a>
+  <a href="https://hamzashazy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=flat-square&logo=vercel" /></a>
   <a href="https://linkedin.com/in/hamzashazy"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" /></a>
   <a href="mailto:hamzashazy.work@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail" /></a>
   <a href="https://github.com/hamzashazy"><img src="https://img.shields.io/badge/GitHub-Follow-black?style=flat-square&logo=github" /></a>
@@ -11,67 +11,70 @@
 
 ---
 
-### 👋 About Me
+### 👨‍💻 About Me
 
-Hey there! I'm **Hamza Shahzad**, an aspiring **Full Stack Web Developer** passionate about building modern, efficient, and scalable web applications using the **MERN Stack**.  
-Currently pursuing **BSCS (6th Semester)** at **National Skills University Islamabad** (CGPA: 3.5).
+I'm **Hamza Shahzad**, a passionate **Full Stack Developer** specializing in the **MERN Stack**.  
+I love transforming ideas into fast, scalable, and user-friendly web applications.  
+My focus is on **backend systems**, **API design**, and **clean, maintainable code**.
 
-I love turning ideas into reality through clean, maintainable code and user-friendly design.
+🎯 Currently exploring **Next.js**, **Firebase**, and **cloud integrations**.  
+📚 Pursuing **BS Computer Science** at *National Skills University, Islamabad (2022–2026)*.  
+🌍 Based in Pakistan | Available for remote collaborations.  
+
+> 💡 *“Clean code, scalability, and real-world impact — that’s what drives my work.”*
 
 ---
 
-### 💼 Experience
+### 🚀 My Tech Stack
 
-**🚀 ODL – MERN Stack Development Intern** *(June 2025 – Present)*  
-- Developing full-stack web applications using **MongoDB, Express, React, Node.js**, and **Tailwind CSS**.  
-- Building **backend APIs**, **authentication systems**, and **responsive UI components**.  
-- Following **clean code** and **Git-based workflows**.
+**Frontend:**  
+`React.js` • `Next.js` • `Tailwind CSS` • `HTML` • `CSS` • `JavaScript`
 
-**📊 Mark Mates – Project Management Intern** *(Jan 2025 – May 2025)*  
-- Managed remote client projects using **ClickUp**, **Jira**, **Slack**, and **Jibble**.  
-- Automated workflows via **Make.com** and **Zapier**.  
-- Coordinated teams from planning to delivery.
+**Backend:**  
+`Node.js` • `Express.js` • `JWT` • `RESTful APIs`
+
+**Database:**  
+`MongoDB` • `MongoDB Atlas` • `SQL`
+
+**Cloud & Tools:**  
+`Firebase` • `Postman` • `Make.com` • `Zapier` • `VS Code` • `Git` • `GitHub`
 
 ---
 
 ### 🧩 Featured Projects
 
-#### 🎓 Campus Management System – Super Admin Panel
-**Tech Stack:** MERN, Tailwind CSS, JWT, Axios, Git  
-- Centralized **Super Admin Dashboard** with full visibility across campuses.  
-- Designed **RESTful APIs** for managing campuses, admins, and users.  
-- Added **JWT authentication** and **protected routes** for secure access.
+#### 🎓 Campus Management System – Super & Campus Admin Panel  
+> A full-stack dashboard for managing multiple campuses, users, and data with role-based access.  
+**Stack:** MERN, Tailwind CSS, JWT  
+🔗 [Live Demo](https://albn-super.vercel.app) • [Code](https://github.com/hamzashazy/albn-super)
 
-#### 🏫 Campus Management System – Campus Admin Panel  
-**Tech Stack:** MERN, Tailwind CSS, JWT, Axios, Git  
-- Campus-specific dashboard for **student and class management**.  
-- Real-time notifications and **role-based access control**.  
-- Modern **responsive design** using Tailwind.
+---
+
+#### 🌾 ZaraiSense – Smart AgriTech Platform *(In Progress)*  
+> AI-powered AgriTech app using Firebase and Google Cloud APIs for crop monitoring and irrigation optimization.  
+**Stack:** Next.js, Firebase, Tailwind CSS, Google APIs  
+🔗 [Preview](https://studio--studio-8734384923-1b975.us-central1.hosted.app)
+
+---
 
 #### 💬 Anonymous Messaging Platform  
-**Tech Stack:** MERN, Tailwind CSS, JWT, Axios, Git  
-- Platform for **anonymous organizational feedback**.  
-- Built secure **JWT-based authentication** and **admin moderation panel**.  
-- Provided insights through an easy-to-use dashboard.
+> Secure feedback platform with anonymous messaging and an admin moderation dashboard.  
+**Stack:** MERN, Tailwind CSS, JWT  
+🔗 [Live Demo](https://hidely.vercel.app) • [Code](https://github.com/hamzashazy/hidelybackend)
 
 ---
 
-### 🧠 Tech Stack & Tools
+### 🧠 Experience
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,html,css,tailwind,git,postman,py,java,cpp,vscode" />
-</p>
+**🚀 ODL – MERN Stack Intern** *(June 2025 – Sept 2025)*  
+- Built and maintained full-stack apps using the MERN stack.  
+- Developed RESTful APIs and integrated authentication flows.  
+- Worked in a collaborative Git-based workflow.
 
----
-
-### 🎓 Education
-
-**🎓 BS Computer Science** – *National Skills University, Islamabad*  
-📆 *Sep 2022 – Jun 2026 (Expected)*  
-📊 *CGPA: 3.5*
-
-**🏫 FSc Pre-Engineering** – *IMCB G-10/4, Islamabad*  
-📆 *Aug 2020 – May 2022*
+**📊 Mark Mates – Project Management Intern** *(Jan 2025 – May 2025)*  
+- Managed client projects using ClickUp, Jira, and Slack.  
+- Automated workflows with Make.com and Zapier.  
+- Assisted in planning, reporting, and resource tracking.
 
 ---
 
@@ -82,17 +85,29 @@ I love turning ideas into reality through clean, maintainable code and user-frie
   <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=hamzashazy&theme=radical" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hamzashazy&theme=react-dark&bg_color=20232a&hide_border=true" />
+</p>
+
 ---
 
-### 🌍 Connect With Me
+### 🧠 Fun Facts
+
+- 🌱 Always learning something new — currently exploring **AI integrations** and **Next.js 15**.  
+- ⚡ Love automating workflows with **Zapier** and **Make.com**.  
+- ☕ Powered by coffee, curiosity, and clean commits.
+
+---
+
+### 📫 Connect With Me
 
 <p align="center">
   <a href="mailto:hamzashazy.work@gmail.com"><img src="https://img.shields.io/badge/Email-hamzashazy.work%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://linkedin.com/in/hamzashazy"><img src="https://img.shields.io/badge/LinkedIn-Hamza%20Shahzad-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/hamzashazy"><img src="https://img.shields.io/badge/GitHub-hamzashazy-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://hamzashazy.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-2EA44F?style=for-the-badge&logo=netlify&logoColor=white" /></a>
+  <a href="https://hamzashazy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-2EA44F?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
 ---
 
-⭐ **If you like my work, please star this repo and connect with me!**
+⭐ **If you like my work, don’t forget to star my repositories and connect on LinkedIn!**
